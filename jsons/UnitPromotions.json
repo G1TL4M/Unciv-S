@@ -835,6 +835,7 @@
 	{
 	    "name": "Rejuvenation", // Fountain of Youth
 		"uniques": ["All healing effects doubled"]
+	},
 	{
 		"name": "Altitude Training", // Mount Kilimanjaro
 		"uniques": ["Double movement in [Hill]","[+10]% Strength <when fighting in [Hill] tiles>"]
