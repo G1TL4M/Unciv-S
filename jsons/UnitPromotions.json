@@ -690,10 +690,6 @@
 		"uniques": ["[-10]% Strength for enemy [Military] units in adjacent [All] tiles"]
 	},
 	{
-		"name": "Rejuvenation", // only for Units that have been close to Natural Wonder Fountain of Youth
-		"uniques": ["All healing effects doubled"]
-	},
-	{
 		"name": "Slinger Withdraw", // only for Slinger and subsequent upgrades
 		"uniques": ["Withdraws before melee combat <with [80]% chance>"]
 	},
@@ -833,6 +829,20 @@
 	{
 		"name": "Faith Healers",
 		"uniques": ["All adjacent units heal [+15] HP when healing"]
+	},
+
+	// Natural Wonder promotions
+	},
+	{
+	    "name": "Rejuvenation", // Fountain of Youth
+		"uniques": ["All healing effects doubled"]
+	{
+		"name": "Altitude Training", // Mount Kilimanjaro
+		"uniques": ["Double movement in [Hill]","[+10]% Strength <when fighting in [Hill] tiles>"]
+	},
+	{
+		"name": "Spear of Fionn", // Giant's Causeway
+		"uniques": ["[+10]% Strength"]
 	},
 	
 	// For barbarian water units
