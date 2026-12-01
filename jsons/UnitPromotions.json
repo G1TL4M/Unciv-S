@@ -832,7 +832,6 @@
 	},
 
 	// Natural Wonder promotions
-	},
 	{
 	    "name": "Rejuvenation", // Fountain of Youth
 		"uniques": ["All healing effects doubled"]
