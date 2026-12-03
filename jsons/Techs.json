@@ -381,7 +381,7 @@
 			{
 				"name": "Scientific Theory",
 				"row": 4,
-				"prerequisites": ["Greenhouse","Architecture","Economics"],
+				"prerequisites": ["Architecture","Economics"],
                 "uniques": ["[+100]% weight to this choice for AI decisions"],
 				"quote": "'Every great advance in science has issued from a new audacity of imagination.' - John Dewey"
 			},
