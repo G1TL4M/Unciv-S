@@ -9,7 +9,8 @@
         "Maritime": 1.2,
         "Mercantile": 1.5,
         "Silk Road": 1.5,
-        "Productive": 1.2
+        "Productive": 1.2,
+        "Isolationist": 0
     }
   },
   {
@@ -26,7 +27,8 @@
           "Militaristic": 9,
           "Religious": 3,
           "Scientific": 3,
-          "Productive": 3
+          "Productive": 3,
+          "Isolationist": 0
     }
   },
   {
@@ -36,7 +38,8 @@
           "Maritime": 2,
           "Mercantile": 3,
           "Silk Road": 3,
-          "Productive": 2
+          "Productive": 2,
+          "Isolationist": 0
       }
   },
   {
@@ -44,14 +47,16 @@
     "description": "We recommend you to start building [wonder] to show the whole world your civilization strength.",
       "weightForCityStateType": {
           "Cultured": 3,
-          "Productive": 2.5
+          "Productive": 2.5,
+          "Isolationist": 0
       }
   },
   {
     "name": "Acquire Great Person",
     "description": "Great People can change the course of a Civilization! You will be rewarded for acquiring a new [greatPerson].",
       "weightForCityStateType": {
-          "Cultured": 3
+          "Cultured": 3,
+          "Isolationist": 0
       }
   },
   {
@@ -61,7 +66,8 @@
       "weightForCityStateType": {
           "Hostile": 2,
           "Friendly": 0.2,
-          "Militaristic": 2
+          "Militaristic": 2,
+          "Isolationist": 0
       }
   },
   {
@@ -70,8 +76,9 @@
     "influence": 35,
       "weightForCityStateType": {
           "Maritime": 3,
-          "Mercantile": 2
+          "Mercantile": 2,
           "Silk Road": 2,
+          "Isolationist": 0
       }
   },
   {
@@ -79,7 +86,8 @@
     "description": "Send your best explorers on a quest to discover Natural Wonders. Nobody knows the location of [naturalWonder] yet.",
       "weightForCityStateType": {
           "Hostile": 0.3,
-          "Militaristic": 0.5
+          "Militaristic": 0.5,
+          "Isolationist": 0
       }
   },
   /* G&K */
@@ -96,7 +104,8 @@
           "Militaristic": 2,
           "Religious": 3,
           "Scientific": 3,
-          "Productive": 3
+          "Productive": 3,
+          "Isolationist": 0
       }
   },
   {
@@ -112,7 +121,8 @@
           "Militaristic": 2,
           "Religious": 3,
           "Scientific": 3,
-          "Productive": 3
+          "Productive": 3,
+          "Isolationist": 0
     }
   },
   {
@@ -129,7 +139,8 @@
           "Militaristic": 0.5,
           "Religious": 0.5,
           "Scientific": 0.5,
-          "Productive": 0.5
+          "Productive": 0.5,
+          "Isolationist": 0
       }
   },
   {
@@ -146,7 +157,8 @@
           "Militaristic": 0.5,
           "Religious": 2,
           "Scientific": 0.5,
-          "Productive": 0.5
+          "Productive": 0.5,
+          "Isolationist": 0
       }
   },
   {
@@ -157,7 +169,8 @@
     "minimumCivs": 3,
       "weightForCityStateType": {
           "Religious": 0.5,
-          "Scientific": 2
+          "Scientific": 2,
+          "Isolationist": 0
       }
   },
   {
@@ -170,6 +183,7 @@
       "weightForCityStateType": {
           "Mercantile": 1.5,
           "Silk Road": 1.5,
+          "Isolationist": 0
       }
   },
   {
@@ -179,7 +193,8 @@
       "weightForCityStateType": {
           "Hostile": 2,
           "Irrational": 1.5,
-          "Friendly": 0.3
+          "Friendly": 0.3,
+          "Isolationist": 0
       }
   },
   {
@@ -192,7 +207,8 @@
           "Mercantile": 1.5,
           "Silk Road": 1.5,
           "Militaristic": 1.5,
-          "Religious": 2.5
+          "Religious": 2.5,
+          "Isolationist": 0
       }
   },
   {
@@ -200,7 +216,8 @@
     "description": "We have heard the tenets of [religionName] and are most curious. Will you send missionaries to teach us about your religion?",
       "weightForCityStateType": {
           "Religious": 3,
-          "Scientific": 0.5
+          "Scientific": 0.5,
+          "Isolationist": 0
       }
   }
   /* BNW */
