@@ -1577,7 +1577,7 @@
 			"[+100]% [Production] <in [All] cities> <upon being declared war on by [All] Civilizations> <for [10] turns>",
 			"Can only be built <in [in capital] cities>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 		"name": "Montezuma I",
@@ -1588,7 +1588,7 @@
 			"[+2] Happiness from each type of luxury resource",
 			"Can only be built <in [in capital] cities>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
     },
     {
 		"name": "Pedro II",
@@ -1606,7 +1606,7 @@
 			"[Faith] cost of purchasing [Great Scientist] units [-15]% <hidden from users>",
 			"Can only be built <in [in capital] cities>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
     },
     {
 		"name": "Wilfred Laurier",
@@ -1617,7 +1617,7 @@
 			"[-50]% Gold cost of acquiring tiles [in all cities] <within [1] tiles of a [Tundra]>",
 			"Can only be built <in [in capital] cities>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
 	{
 		"name": "Qin Shi Huang",
@@ -1633,7 +1633,7 @@
 			"Only available <in cities without a [Wu Zetian]>",
 			"Only available <in cities without a [Yongle]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 		"name": "Wu Zetian",
@@ -1648,7 +1648,7 @@
 			"Only available <in cities without a [Qin Shi Huang]>",
 			"Only available <in cities without a [Yongle]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 		"name": "Yongle",
@@ -1661,7 +1661,7 @@
 			"Only available <in cities without a [Qin Shi Huang]>",
 			"Only available <in cities without a [Wu Zetian]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
     },
 	{
 		"name": "Cleopatra",
@@ -1673,7 +1673,7 @@
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Hatshepsut]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 		"name": "Hatshepsut",
@@ -1686,7 +1686,7 @@
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Cleopatra]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
 	{
 		"name": "Victoria",
@@ -1700,7 +1700,7 @@
 			"Only available <in cities without a [Eleanor of Aquitaine]>",
 			"Only available <in cities without a [Winston Churchill]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
         "name": "Winston Churchill",
@@ -1712,7 +1712,7 @@
 			"Only available <in cities without a [Eleanor of Aquitaine]>",
 			"Only available <in cities without a [Victoria]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 		"name": "Charlemagne",
@@ -1730,7 +1730,7 @@
 			"Only available <in cities without a [Napoleon Bonaparte]>",
 			"Only available <in cities without a [Lafayette]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
 	{
 		"name": "Lafayette",
@@ -1745,7 +1745,7 @@
 			"Only available <in cities without a [Eleanor of Aquitaine]>",
 			"Only available <in cities without a [Napoleon Bonaparte]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
 	{
 	    "name": "Napoleon Bonaparte",
@@ -1758,7 +1758,7 @@
 			"Only available <in cities without a [Eleanor of Aquitaine]>",
 			"Only available <in cities without a [Lafayette]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 	    "name": "Arminius"
@@ -1770,7 +1770,7 @@
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Frederick Barbarossa]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
 	{
 		"name": "Frederick Barbarossa"
@@ -1782,7 +1782,7 @@
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Arminius]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 		"name": "Alexander",
@@ -1795,7 +1795,9 @@
 			"Only available <in cities without a [Leonidas]>",
 			"Only available <in cities without a [Minos]>",
 			"Only available <in cities without a [Pericles]>",
-		    "Only available <in cities without a [Theodora]>"]
+		    "Only available <in cities without a [Theodora]>",
+		    "Moves to new capital when capital changes",
+		    "Unsellable"]
 	},
 	{
 		"name": "Leonidas",
@@ -1809,7 +1811,9 @@
 			"Only available <in cities without a [Alexander]>",
 			"Only available <in cities without a [Minos]>",
 			"Only available <in cities without a [Pericles]>",
-		    "Only available <in cities without a [Theodora]>"]
+		    "Only available <in cities without a [Theodora]>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
 	},
     {
 	    "name": "Minos",
@@ -1823,7 +1827,9 @@
 			"Only available <in cities without a [Alexander]>",
 			"Only available <in cities without a [Leonidas]>",
 			"Only available <in cities without a [Pericles]>",
-			"Only available <in cities without a [Theodora]>"]
+			"Only available <in cities without a [Theodora]>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
 	},
     {
 		"name": "Pericles",
@@ -1836,7 +1842,9 @@
 			"Only available <in cities without a [Alexander]>",
 			"Only available <in cities without a [Leonidas]>",
 			"Only available <in cities without a [Minos]>",
-			"Only available <in cities without a [Theodora]>"]
+			"Only available <in cities without a [Theodora]>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
 	},
 	{
 		"name": "Theodora",
@@ -1849,7 +1857,9 @@
 			"Only available <in cities without a [Alexander]>",
 			"Only available <in cities without a [Leonidas]>",
 			"Only available <in cities without a [Minos]>",
-			"Only available <in cities without a [Pericles]>"]
+			"Only available <in cities without a [Pericles]>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
 	},
     {
 		"name": "Pachacuti",
@@ -1859,7 +1869,9 @@
 		"uniques": ["Get the leader title of [Pachacuti]",
 			"[+1 Food] from every [Mountain]",
 			"[All] units gain the [Qhapaq Nan] promotion",
-			"Can only be built <in [in capital] cities>"]
+			"Can only be built <in [in capital] cities>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
 	},
 	{
 		"name": "Gitarja",
@@ -1870,7 +1882,9 @@
 			"May buy [{Military} {Water}] units with [Faith] for [2] times their normal Production cost",
 			"[+2 Faith] from every [City center] <with [1] to [6] neighboring [Coast] tiles>",
 			"[+2 Faith] from every [City center] <with [1] to [6] neighboring [Lakes] tiles>",
-			"Can only be built <in [in capital] cities>"]
+			"Can only be built <in [in capital] cities>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
 	},
     {
 		"name": "Mahatma Ghandi",
@@ -1891,19 +1905,23 @@
 		"culture": 1,
 		"uniques": ["Get the leader title of [Hiawatha]",
 			"Can spend Gold to annex or puppet a City-State that has been your Ally for [7] turns",
-			"Can only be built <in [in capital] cities>"]
+			"Can only be built <in [in capital] cities>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
 	},
 	{
 		"name": "Enrico Dandolo",
 		"uniqueTo": "Italy",
 		"cost": 0,
 		"gold": 1,
-		"uniques": ["Get the leader title of [Enrico Dandolo Of Venice]",
+		"uniques": ["Get the leader title of [Enrico Dandolo of Venice]",
 			"[+100]% [Gold] [in capital]",
 			"Receive free [Merchant of Venice] <after discovering [Optics]>",
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Pope Innocent III]>",
-			"Only available <in cities without a [Simone Boccanegra]>"]
+			"Only available <in cities without a [Simone Boccanegra]>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
     },
     {
 	    "name": "Pope Innocent III",
@@ -1918,19 +1936,23 @@
 			"Gain a free [Temple] [in all cities] <after discovering [Education]>",
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Enrico Dandolo]>",
-			"Only available <in cities without a [Simone Boccanegra]>"]
+			"Only available <in cities without a [Simone Boccanegra]>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
     },
 	{
 		"name": "Simone Boccanegra",
 		"uniqueTo": "Italy",
 		"cost": 0,
 		"science": 1
-		"uniques": ["Get the leader title of [Simone Boccanegra Of Genoa]",
+		"uniques": ["Get the leader title of [Simone Boccanegra of Genoa]",
 			"[+15]% [Gold] [in all cities connected to capital]",
 		    "[+15]% [Science] <during the [Medieval era]>",
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Enrico Dandolo]>",
-			"Only available <in cities without a [Pope Innocent III]>"]
+			"Only available <in cities without a [Pope Innocent III]>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
 	},
     {
 	    "name": "Hojo Tokimune",
@@ -1942,7 +1964,9 @@
 			"[+33]% Strength <for [Water] units> <when fighting in [Coast] tiles>",
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Meiji]>",
-			"Only available <in cities without a [Shirakawa]>"]
+			"Only available <in cities without a [Shirakawa]>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
 	},
     {
 	    "name": "Meiji",
@@ -1955,7 +1979,9 @@
 			"[+50]% Production when constructing [Production] buildings [in all cities] <hidden from users>",
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Hojo Tokimune]>",
-			"Only available <in cities without a [Shirakawa]>"]
+			"Only available <in cities without a [Shirakawa]>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
 	},
     {
 	    "name": "Shirakawa",
@@ -1968,7 +1994,9 @@
 			"[Work Boats] units gain the [Mono No Aware] promotion",
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Hojo Tokimune]>",
-			"Only available <in cities without a [Meiji]>"]
+			"Only available <in cities without a [Meiji]>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
 	},
     {
 		"name": "Joseon",
@@ -1982,7 +2010,9 @@
 			"[+1 Culture, +1 Science] from every specialist [in capital] <hidden from users>",
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Seondeok]>",
-			"Only available <in cities without a [Taejo Wang Kŏn]>"]
+			"Only available <in cities without a [Taejo Wang Kŏn]>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
 	},
 	{
 		"name": "Seondeok",
@@ -1995,7 +2025,9 @@
 			"[+6]% [Culture] [in all cities with a garrison] <hidden from users>",
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Joseon]>",
-			"Only available <in cities without a [Taejo Wang Kŏn]>"]
+			"Only available <in cities without a [Taejo Wang Kŏn]>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
 	},
     {
 	    "name": "Taejo Wang Kŏn",
@@ -2006,8 +2038,10 @@
 			"[+2 Culture] from every [Great Improvement]",
             "[+25]% Yield from every [Great Improvment] <during a Golden Age>",
 			"Can only be built <in [in capital] cities>",
-			"Only available <in cities without a [Joseon]>"
-			"Only available <in cities without a [Seondeok]>"]
+			"Only available <in cities without a [Joseon]>",
+			"Only available <in cities without a [Seondeok]>",
+			"Moves to new capital when capital changes",
+		    "Unsellable"]
     },
     {
 	    "name": "Mansa Musa",
@@ -2019,7 +2053,7 @@
 			"[+25]% [Gold] from Trade Routes <during a Golden Age>",
 			"Can only be built <in [in capital] cities>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 		"name": "Genghis Khan",
@@ -2032,7 +2066,7 @@
 			"Only available <in cities without a [Kublai Khan]>",
 			"Can only be built <in [in capital] cities>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
 	{
 		"name": "Cyrus",
@@ -2048,7 +2082,7 @@
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Xerxes]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 		"name": "Xerxes",
@@ -2062,7 +2096,7 @@
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Cyrus]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
 	{
 		"name": "Joao III",
@@ -2073,7 +2107,7 @@
 			"City-State territory always counts as friendly territory",
 			"Can only be built [in [in capital] cities]",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 		"name": "Augustus",
@@ -2087,7 +2121,7 @@
 			"Only available <in cities without a [Octavian]>",
 			"Only available <in cities without a [Trajan]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
 	{
 		"name": "Julius",
@@ -2103,7 +2137,7 @@
 			"Only available <in cities without a [Octavian]>",
 			"Only available <in cities without a [Trajan]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
 	{
 		"name": "Octavian",
@@ -2118,7 +2152,7 @@
 			"Only available <in cities without a [Julius]>",
 			"Only available <in cities without a [Trajan]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
     },
     {
 		"name": "Trajan",
@@ -2132,7 +2166,7 @@
 			"Only available <in cities without a [Julius]>",
 			"Only available <in cities without a [Octavian]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
 	{
 		"name": "Peter I",
@@ -2143,7 +2177,7 @@
 			"Science gained from research agreements [+50]%",
 			"Can only be built <in [in capital] cities>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 		"name": "Abdul Aziz al Saud",
@@ -2154,7 +2188,7 @@
 			"[+100]% [Oil] resource production",
 			"Can only be built <in [in capital] cities>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
 	{
 		"name": "Isabella I",
@@ -2168,7 +2202,7 @@
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Philip II]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 		"name": "Philip II",
@@ -2180,7 +2214,7 @@
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Isabella I]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 		"name": "Gilgamesh",
@@ -2191,7 +2225,7 @@
 			"When declaring friendship, both parties gain a [50]% boost to great person generation",
 			"Can only be built <in [in capital] cities>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
         "name": "Ambiorix",
@@ -2206,7 +2240,7 @@
 			"Only available <in cities without a [Boudicca]>",
 			"Only available <in cities without a [Robert The Bruce]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 	    "name": "Boudicca",
@@ -2220,7 +2254,7 @@
 			"Only available <in cities without a [Ambiorix]>",
 			"Only available <in cities without a [Robert the Bruce]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 		"name": "Robert the Bruce",
@@ -2246,7 +2280,7 @@
 			"[+1 Gold] from every [Camp]",
 			"[+1 Gold] from [Pasture] tiles [in all cities]",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
 	{
 		"name": "Kupe",
@@ -2260,7 +2294,7 @@
 			"Free [Worker] appears",
 			"Can only be built <in [in capital] cities>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
 	{
 		"name": "Lautaro",
@@ -2271,7 +2305,7 @@
 			"[+67]% Strength <during a Golden Age>",
 			"Can only be built <in [in capital] cities>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
 	{
 		"name": "Abraham Lincoln",
@@ -2288,7 +2322,7 @@
 			"Only available <in cities without a [Theodore Roosevelt (Bull Moose)]>",
 			"Only available <in cities without a [Theodore Roosevelt (Rough Rider)]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 	    "name": "Benjamin Franklin",
@@ -2304,7 +2338,7 @@
 			"Only available <in cities without a [Theodore Roosevelt (Bull Moose)]>",
 			"Only available <in cities without a [Theodore Roosevelt (Rough Rider)]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
 	    "name": "George Washington",
@@ -2321,7 +2355,7 @@
 			"Only available <in cities without a [Theodore Roosevelt (Bull Moose)]>",
 			"Only available <in cities without a [Theodore Roosevelt (Rough Rider)]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
 	{
 		"name": "Theodore Roosevelt (Bull Moose)",
@@ -2338,7 +2372,7 @@
 			"Only available <in cities without a [George Washington]>",
 			"Only available <in cities without a [Theodore Roosevelt (Rough Rider)]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
     },
     {
 	    "name": "Theodore Roosevelt (Rough Rider)",
@@ -2354,7 +2388,7 @@
 			"Only available <in cities without a [George Washington]>",
 			"Only available <in cities without a [Theodore Roosevelt (Bull Moose)]>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
 	},
     {
         "name": "Shaka",
@@ -2365,7 +2399,7 @@
 			"[+25]% Strength <for [Melee] units> <when adjacent to a [Melee] unit>",
 			"Can only be built <in [in capital] cities>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
     }
 
     {
@@ -2384,7 +2418,7 @@
 			"Only available <in cities without a [Winston Churchill]>",
 			"Can only be built <in [in capital] cities>",
 			"Moves to new capital when capital changes",
-			"unsellable"]
+			"Unsellable"]
     },
     {
 		"name": "Kublai Khan",
