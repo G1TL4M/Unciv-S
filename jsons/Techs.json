@@ -342,12 +342,6 @@
 				"quote": "'Architecture begins where engineering ends.' - Walter Gropius"
 			},
 			{
-				"name": "Greenhouse",
-				"row": 5,
-				"prerequisites": ["Acoustics"],
-				"quote": "'Lorem ipsum dolor sit amet.' - Developer"
-			},
-			{
 				"name": "Economics",
 				"row": 6,
 				"prerequisites": ["Banking","Printing Press"],
