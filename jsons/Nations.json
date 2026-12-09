@@ -2797,6 +2797,39 @@
         "spyNames": ["Adapa","Kubaba","Nabu","Nergal","Ninlil","Ninurta","Nisroch","Shamash","Pazuzu","Qingu"]
 	},
 	{
+		"name": "Tonga",
+		"leaderName": "Kau'ulufonua",
+		"adjective": ["Tongan"],
+		"startBias": ["Coast","Jungle"],
+		"preferredVictoryType": "Diplomatic",
+		
+		"startIntroPart1": "Across the trackless seas the double-hulled Tongan ships sail, guided by nothing but the stars. The singer’s chant drives them forward, to seek new sea-stone harbors, new atolls and new fishing grounds. Listen to the slit-drum, and the rush of waves on the hull - a new shore await",
+		"startIntroPart2": "",
+		
+		"declaringWar": "",
+		"attacked": "",
+		"defeated": "",
+		"introduction": "",
+		
+		"neutralHello": "",
+		"hateHello": "",
+		"tradeRequest": "",
+		"denounced": "",
+		//"declaringfriendship": "",
+
+		"spyNames": ["Takalaua","Kaloafutonga","Havea","Fatafehi","Kaloa","Mataukipa","Ma'uhau","Vaelaveamata","Momo","Fefafa"],
+
+		"outerColor": [164,3,6],
+		"innerColor": [255,240,230],
+		"uniqueName": "Lords of the South",
+		"uniques": ["Comment [Gain 30 [Culture] upon discovering a [City center], increasing by 20 [Culture] each age (modified by game speed)]",
+					"[All] units gain the [Tu'i Tonga] promotion <hidden from users>",
+					"Enables [Scout] units to enter ocean tiles <hidden from users>"],
+		"cities": ["Lapaha","Toloa","Heketā","Mu'a","Tatakamotonga","Nukuleka","Fakatefenga","Mele Havea","Vaipuna","Tongoleleka",
+			"Faleloa","Pukotala","Falevai","Ha'ateiho","Holopeka","'Atele","Fotua","Lotofoa","Koulo","Felemea",
+			"Kolonga","Fua'amotu","Folaha","Malapo"]
+	},
+	{
 		"name": "Turkiye",
 		"leaderName": "Suleiman I",
 		"adjective": ["Ottoman"],
