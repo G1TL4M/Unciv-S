@@ -1047,8 +1047,8 @@
 		"hateHello": "What do you want?",
 		"tradeRequest": "Accept this agreement or suffer the consequences.",
 
-        "outerColor": [139,32,23],
-        "innerColor": [134,238,214],
+        "outerColor": [152,3,3],
+        "innerColor": [3,172,172],
 
 		"favoredReligion": "Teotl",
 		"uniqueName": "Sacrificial Captives",
@@ -1771,7 +1771,7 @@
 		"spyNames": ["Adityawarman","Kidul","Bayu","Dewi","Jayapangus","Pitaloka","Raden","Sukarna","Samaragrawira","Susilawati"],
 
 		"outerColor": [152,3,3],
-		"innerColor": [3,152,76],
+		"innerColor": [152,245,192],
 		"favoredReligion": "Buddhism",
 		"uniqueName": "Negara",
 		"uniques": ["Comment [[+2 Science, +2 Gold, -1 Food] from every specialist [in all cities except the capital]]",
@@ -1901,8 +1901,8 @@
 		"denounced": "",
 		"declaringfriendship": "",
 
-		"outerColor": [12,82,56],
-		"innerColor": [249,24,30],
+		"outerColor": [90,45,3],
+		"innerColor": [3,152,3],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Revolución",
 		"uniqueText": "+25% [Culture] for 12 turns after starting any policy tree",
@@ -1941,8 +1941,8 @@
 		"neutralHello": "Greetings!",
 		"hateHello": "What are you doing here?",
 		"tradeRequest": "I came with all hope, but haven't reached an agreement.",
-		"outerColor": [123,3,0],
-		"innerColor": [40,179,79],
+		"outerColor": [152,3,3],
+		"innerColor": [3,152,3],
 		"favoredReligion": "Islam",
 		"uniqueName": "Gateway to Africa",
 		"uniques": ["[+1 Culture, +2 Gold] from each Trade Route"],
