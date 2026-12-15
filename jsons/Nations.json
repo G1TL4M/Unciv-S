@@ -29,8 +29,8 @@
 
 		"tradeRequest": "It appears that you do have a reason for existing – to make this deal with me.",
 
-		"outerColor": [27,53,63],
-		"innerColor": [213,249,255],
+		"outerColor": [33,65,65],
+		"innerColor": [152,245,245],
 		"favoredReligion": "Islam",
 		"uniqueName": "Ingenuity",
 		"uniques": ["Free [Great Scientist] appears <upon discovering [Writing] technology>", "[Great Scientist] is earned [50]% faster"],
@@ -159,8 +159,8 @@
 		"neutralHello": "Hello!",
 		"hateHello": "What do you need?!",
 		"tradeRequest": "How would you like it if I propose this kind of exchange?",
-		"outerColor": [239, 180, 0],
-		"innerColor": [0, 0, 0],
+		"outerColor": [249,190,0],
+		"innerColor": [0,0,0],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Siberian Riches",
 		"uniques": ["[+1 Production] from every [Strategic resource]","[+100]% [Horses] resource production",
@@ -192,7 +192,7 @@
 		"hateHello": "What do you want?",
 		"tradeRequest": "I offer this, for your consideration.",
 		"outerColor": [70, 0, 118],
-		"innerColor": [240, 199, 0],
+		"innerColor": [249,190,0],
 		"favoredReligion": "Christianity",
 		"uniqueName": "The Glory of Rome",
 		"uniques": ["[+25]% Production towards any buildings that already exist in the Capital"],
@@ -352,7 +352,7 @@
 		"neutralHello": "Hello.",
 		"hateHello": "Oh, it's you",
 		"tradeRequest": "We have many things to discuss and have much to benefit from each other.",
-		"outerColor": [27,33,96],
+		"outerColor": [3,3,152],
 		"innerColor": [255,0,0],
 		"favoredReligion": "Confucianism",
 		"uniqueName": "Scholars of the Jade Hall",
@@ -658,7 +658,7 @@
 		"neutralHello": "Oh, welcome!",
 		"hateHello": "Oh, it is you.",
 		"tradeRequest": "My friend, it is my belief that this settlement can benefit both our peoples.",
-        "outerColor": [8, 8, 166],
+        "outerColor": [3,3,152],
 		"innerColor": [249, 247, 3],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Nobel Prize",
@@ -889,7 +889,7 @@
 		"spyNames": ["Dagnew","Dinqinesh","Iyasu","Menen","Mengesha","Senedu","Sebhat","Tewabech","Wolde","Zewditu"],
 
 		"outerColor": [255,255,20],
-		"innerColor": [25,120,25],
+		"innerColor": [3,152,3],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Kingdom of Natural Wealth",
 		"uniques": ["[+3 Gold] from [resource] tiles [in all coastal cities]"],
@@ -916,8 +916,8 @@
 		"hateHello": "We do not fear war",
 		"tradeRequest": "Check out this",
 		
-		"outerColor": [141, 54, 11],
-		"innerColor": [255, 255, 255],
+		"outerColor": [152,76,3],
+		"innerColor": [255,255,255],
 		"favoredReligion": "Dreamtime",
 		"uniqueName": "Tjukurpa",
 		"uniques": ["[+1 Culture] from all [Culture] buildings","[+3 Culture] from [Natural Wonder] tiles [in all cities]","[+3 Culture] from [Holy site] tiles [in all cities]"],
@@ -956,7 +956,7 @@
 		"leaderName": "Julio Roca",
 		"adjective": ["Argentine"],
 		"outerColor": [87, 129, 167],
-		"innerColor": [252, 209, 22],
+		"innerColor": [249,190,0],
 		"spyNames": ["Che","Pibe"],
 
 		"startBias": ["Plains"],
@@ -1007,8 +1007,8 @@
 		"hateHello": "An unwelcome turn.",
 		"tradeRequest": "I've sent a trade delegation to your territories. I hope you will receive them with my sincerest thanks.",
 		
-		"outerColor": [21,108,49],
-		"innerColor": [248,217,2],
+		"outerColor": [3,152,3],
+		"innerColor": [249,190,0],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Land Down Under",
 		"uniques": ["[15]% Food is carried over after population increases [in all coastal cities]",
@@ -1077,8 +1077,8 @@
 		"neutralHello": "Hello.",
 		"hateHello": "What do you want?",
 		"tradeRequest": "Should we prosper through commerce?",
-		"outerColor": [107,208,6],
-		"innerColor": [63,106,64],
+		"outerColor": [5,245,5],
+		"innerColor": [3,152,3],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Carnival",
 		"uniques": ["[+50]% [Culture] [in all cities] <during a Golden Age>","[Great Artist] is earned [50]% faster <during a Golden Age>"],
@@ -1246,7 +1246,7 @@
 
 		"spyNames": ["Anasuya","Govind","Bhadraa","Krishna","Kerani","Paramveer","Reeya","Purshotam","Sita","Uday"],
 
-		"outerColor": [121,0,2],
+		"outerColor": [3,3,152],
 		"innerColor": [252,206,24],
 		"favoredReligion": "Hinduism",
 		"uniqueName": "Samayam",
@@ -1446,8 +1446,8 @@
 		"hateHello": "What do you want now?",
 		"tradeRequest": "The Incan people offer this fair trade.",
 
-        "outerColor": [255,184,33],
-        "innerColor": [3,115,86],
+        "outerColor": [152,76,3],
+        "innerColor": [249,190,0],
 
 		"favoredReligion": "Inti",
 		"uniqueName": "Great Andean Road",
@@ -1616,7 +1616,7 @@
 		"hateHello": "What do you want?",
 		"tradeRequest": "Better hurry, I may change my mind.",
 		
-		"outerColor": [0, 140, 69],
+		"outerColor": [3,152,3],
 		"innerColor": [244, 249, 255],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Renaissance",
@@ -1702,7 +1702,7 @@
 		"hateHello": "That is unfortunate.",
 		"tradeRequest": "My trade delegation should be arriving soon!",
 		
-		"outerColor": [248,217,2],
+		"outerColor": [249,190,0],
 		"innerColor": [205,0,1],
 		"uniqueName": "Nkisi",
 		"uniques": [
@@ -1871,7 +1871,7 @@
 		"spyNames": ["Darshan","Asha","Kuruvilla","Dakshina","Narayan","Lajila","Pulkit","Savatari","Surya","Vineeta"],
 
 		"outerColor": [50,200,200],
-		"innerColor": [50,10,150],
+		"innerColor": [3,3,152],
 		"favoredReligion": "Hinduism",
 		"uniqueName": "Dhamma Lipi",
 		"uniques": ["Gain a free [Pantheon] belief <upon discovering [Philosophy] technology>",
@@ -1999,7 +1999,7 @@
 		"tradeRequest": "Our delegation brings goodwill!",
 		
 		"outerColor": [251,236,127],
-		"innerColor": [146,74,1],
+		"innerColor": [152,76,3],
 		"favoredReligion": "Islam",
 		"uniqueName": "Ta-Seti",
 		"uniqueText": "Ranged units gain +50% combat experience, +30% Production when constructing Ranged units in all cities, +1 Production from every Strategic, and +2 Gold for every Bonus resource.",
@@ -2067,7 +2067,7 @@
 		"hateHello": "Why did you come?",
 		"tradeRequest": "Will you consider this offer?",
 		"outerColor": [240,240,240],
-		"innerColor": [8,25,115],
+		"innerColor": [3,3,152],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Mare Clausum",
 		"uniques": ["[+3 Gold] from every [Luxury resource]"],
@@ -2099,7 +2099,7 @@
 		"hateHello": "Oh, it's you.",
 		"tradeRequest": "Come forth, let's do business.",
 		
-		"outerColor": [ 0,108,53],
+		"outerColor": [3,152,3],
 		"innerColor": [255,255,255],
 		"favoredReligion": "Islam",
 		"uniqueName": "Hajj",
@@ -2133,7 +2133,7 @@
 		"tradeRequest": "It appears that you do have a reason for existing – to make this deal with me.",
 				
 		"outerColor": [189, 208, 242],
-		"innerColor": [21, 23, 26],
+		"innerColor": [33,65,65],
 		"uniqueName": "Frozen Frontier",
 		"uniques": ["[+15]% Strength <when fighting in [Tundra] tiles>","[+15]% Strength <when fighting in [Forest] tiles>","[+2 Gold, +2 Food] in cities on [Tundra] tiles","[+2 Faith] in cities on [Tundra] tiles <during a Golden Age>"],
 		"cities": ["Yakutsk",
@@ -2293,7 +2293,7 @@
 		"tradeRequest": "My people send you gifts. With these you will last through winter.",
 		
 		"outerColor": [1,42,108],
-		"innerColor": [70,175,10],
+		"innerColor": [3,152,3],
 		"favoredReligion": "Wakan Tanka",
 		"uniqueName": "Nihithaw",
 		"uniques": ["Free [Worker] appears <upon discovering [Pottery] technology>",
@@ -2331,7 +2331,7 @@
 		"hateHello": "What do you need?!",
 		"tradeRequest": "How would you like it if I propose this kind of exchange?",
 		
-        "outerColor": [29, 61, 53],
+        "outerColor": [33,65,65],
 		"innerColor": [186, 255, 238],
 		"favoredReligion": "Dreamtime",
 		"uniqueName": "Fighting Gunditjmara",
@@ -2525,7 +2525,7 @@
 
 		"neutralHello": "A fine day, it helps you.",
 		"outerColor": [198, 141, 99],
-		"innerColor": [24, 63, 66],
+		"innerColor": [33,65,65],
 		"favoredReligion": "Teotl",
 		"uniqueName": "The Long Count",
 		"uniques": ["Receive a free Great Person at the end of every [Maya Long Count calendar cycle] (every 394 years), after researching [Theology]. Each bonus person can only be chosen once.",
@@ -2717,7 +2717,7 @@
 		"hateHello": "Well?",
 		"tradeRequest": "Is the following trade of interest to you?",
 
-        "outerColor": [34,45,136],
+        "outerColor": [3,3,152],
         "innerColor": [255,255,255],
 
         "favoredReligion": "Christianity",
@@ -2917,8 +2917,8 @@
 		
 		"tradeRequest": "It appears that you do have a reason for existing – to make this deal with me.",
 				
-		"outerColor": [255, 255, 255],
-		"innerColor": [58, 81, 196],
+		"outerColor": [152,245,245],
+		"innerColor": [3,3,152],
 		"favoredReligion": "Wakan Tanka",
 		"uniqueName": "Wabanaki Confederacy",
 		"uniques": ["[+20]% Production when constructing [Water] units [in all cities]","[Gold] cost of purchasing [Water] units [-50]% <during a Golden Age>"],
