@@ -62,8 +62,8 @@
 
 		"tradeRequest": "My friend, does this seem reasonable to you?",
 
-		"outerColor": [255, 255, 255],
-		"innerColor": [65, 141, 254],
+		"outerColor": [255,255,255],
+		"innerColor": [5,152,245],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Hellenic League",
 		"uniques": ["[-50]% City-State Influence degradation", "City-State Influence recovers at twice the normal rate", "City-State territory always counts as friendly territory"],
@@ -92,7 +92,7 @@
 		"hateHello": "Oh. It's you?",
 		"tradeRequest": "My friend, do you think you can accept this request?",
 
-        "outerColor": [9, 112, 84],
+        "outerColor": [3,152,76],
         "innerColor": [255,255,255],
 
 		"favoredReligion": "Taoism",
@@ -318,7 +318,7 @@
 		"hateHello": "What do you want?",
 		"tradeRequest": "Let us do business! Would you be interested?",
 
-        "outerColor": [245,248,185],
+        "outerColor": [245,245,152],
         "innerColor": [18,84,30],
 
 		"favoredReligion": "Islam",
@@ -380,8 +380,8 @@
 		"hateHello": "Ahh... you...",
 		"tradeRequest": "In my endless magnanimity, I am making you this offer. You agree, of course?",
 
-        "outerColor": [153,5,3],
-        "innerColor": [244,232,54],
+        "outerColor": [152,3,3],
+        "innerColor": [245,190,0],
 
 		"favoredReligion": "Zoroastrianism",
 		"uniqueName": "Achaemenid Legacy",
@@ -475,8 +475,8 @@
 		"neutralHello": "Greetings.",
 		"hateHello": "Well?",
 		"tradeRequest": "I hope this deal will receive your blessing.",
-		"outerColor": [84,26,26],
-		"innerColor": [255,168,168],
+		"outerColor": [152,3,3],
+		"innerColor": [245,152,152],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Seven Cities of Gold",
 		"uniques": ["[+100 Gold] for discovering a Natural Wonder (bonus enhanced to [+500 Gold] if first to discover it)",
@@ -506,8 +506,8 @@
 		"neutralHello": "Greetings.",
 		"hateHello": "Oh, it's you.",
 		"tradeRequest": "Can I interest you in this deal?",
-		"outerColor": [214, 145, 19],
-		"innerColor": [90, 0, 10],
+		"outerColor": [245,152,5],
+		"innerColor": [90,45,3],
 		"favoredReligion": "Islam",
 		"uniqueName": "River Warlord",
 		"uniques": ["Receive [+200]% Gold from Barbarian encampments and pillaging Cities", "[+100]% Strength <when defending> <for [Embarked] units>",
@@ -536,8 +536,8 @@
 		"neutralHello": "Hello.",
 		"hateHello": "So what now?",
 		"tradeRequest": "I am not always this generous, but we hope you take this rare opportunity we give you.",
-		"outerColor": [81,0,9],
-		"innerColor": [255,120,0],
+		"outerColor": [152,3,3],
+		"innerColor": [245,152,5],
 		"favoredReligion": "Tengriism",
 		"uniqueName": "Mongol Terror",
 		"uniques": ["[+30]% Strength <vs [City-States]>", "[+1] Movement <for [Mounted] units>",
@@ -569,7 +569,7 @@
 		"tradeRequest": "This is a fine deal! Even a drunk beggar would agree!",
 
         "outerColor": [51,25,0],
-        "innerColor": [255,255,102],
+        "innerColor": [245,245,152],
 
 		"favoredReligion": "Christianity",
 		"uniqueName": "Viking Fury",
@@ -629,8 +629,8 @@
 		"neutralHello": "Once again, greetings.",
 		"hateHello": "What do you want?",
 		"tradeRequest": "I believe I have something that may be of some importance to you.",
-		"outerColor": [225, 163, 50],
-		"innerColor": [255, 255, 255],
+		"outerColor": [245,152,5],
+		"innerColor": [255,255,255],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Dutch East India Company",
 		"uniques": ["Retain [50]% of the happiness from a luxury after the last copy has been traded away"],
@@ -691,7 +691,7 @@
 		"hateHello": "Oh, it's ye!",
 		"tradeRequest": "I see you admire my new damask. Nobody should say that I am an unjust woman. Let's reach an agreement!",
 
-        "outerColor": [234,0,0],
+        "outerColor": [245,5,5],
         "innerColor": [255,255,255],
 
 		"favoredReligion": "Christianity",
@@ -822,8 +822,8 @@
 
 		"hateHello": "What do you want?",
 
-        "outerColor": [18, 66, 22],
-        "innerColor": [255, 56, 56],
+        "outerColor": [3, 120, 3],
+        "innerColor": [245, 5, 5],
 
 		"favoredReligion": "Christianity",
 		"uniqueName": "Spirit of Adwa",
@@ -855,8 +855,8 @@
 		"hateHello": "Oh, it's you.",
 		"tradeRequest": "Come forth, let's do business.",
 		
-		"outerColor": [255, 255, 255],
-		"innerColor": [0, 0, 0],
+		"outerColor": [255,255,255],
+		"innerColor": [0,0,0],
 		"favoredReligion": "Islam",
 		"uniqueName": "Trade Caravans",
 		"uniques": ["[+1 Gold] from each Trade Route"],
@@ -939,8 +939,8 @@
 		"neutralHello": "Greetings.",
 		"hateHello": "What do you want?",
 		"tradeRequest": "Better hurry, it's freezing.",
-		"outerColor": [91, 146, 229],
-		"innerColor": [255, 255, 255],
+		"outerColor": [5,152,245],
+		"innerColor": [255,255,255],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Pristine Wilderness",
 		"uniques": ["[+2 Food] from every [City center] <in [Snow] tiles>","[+2 Food] from every [Great Improvement] <in [Snow] tiles>"],
@@ -1144,8 +1144,8 @@
 
 		"spyNames": ["Kagolo","Daudi","Nuhu","Kamaanya","Mulondo","Kigali","Lwanga","Kinogo","Sebanakitta","Mawanda"],
 
-		"outerColor": [179,179,107],
-		"innerColor": [161,51,43],
+		"outerColor": [200,185,75],
+		"innerColor": [152,3,3],
 		"uniqueName": "'Nnalubaale",
 		"uniques": ["[+2 Culture, +2 Food] from every [Lakes]",
 					"[Military] units gain the [Amphibious] promotion"],
@@ -1171,8 +1171,8 @@
         "hateHello": "What do you want?",
         "tradeRequest": "My granaries overflow and my craftsmen are ready. Shall our kingdoms benefit as one?",
 		
-        "outerColor": [255, 148, 10],
-        "innerColor": [3, 16, 230],
+        "outerColor": [245,152,5],
+        "innerColor": [3,3,152],
 		"favoredReligion": "Buddhism",
         "uniqueName": "Pyu City States",
         "uniques": ["[+1 Happiness] [in all cities]"],
@@ -1247,7 +1247,7 @@
 		"spyNames": ["Anasuya","Govind","Bhadraa","Krishna","Kerani","Paramveer","Reeya","Purshotam","Sita","Uday"],
 
 		"outerColor": [3,3,152],
-		"innerColor": [252,206,24],
+		"innerColor": [245,152,5],
 		"favoredReligion": "Hinduism",
 		"uniqueName": "Samayam",
 		"uniques": ["Gifts of Gold to City-States generate [100]% more Influence",
@@ -1271,8 +1271,8 @@
 		"hateHello": "Tyrant!.",
 		"tradeRequest": "I send to you a delegation of my finest horsemen. Will you let them in?",
 		
-		"outerColor": [1,42,108],
-		"innerColor": [245,217,0],
+		"outerColor": [3,3,152],
+		"innerColor": [245,190,0],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Ejército Patriota",
 		"uniques": ["[+2] Movement <for [non-air] units>"],
@@ -1374,8 +1374,8 @@
 		"hateHello": "It's you.",
 		"tradeRequest": "France offers you this exceptional proposition.",
 
-        "outerColor": [ 38, 98, 255],
-        "innerColor": [239,236,148],
+        "outerColor": [5,5,245],
+        "innerColor": [245,245,152],
 
 		"favoredReligion": "Christianity",
 		"uniqueName": "City of Light",
@@ -1415,8 +1415,8 @@
 
 		"spyNames": ["Lili’uokalani","Kamehameha","Ka’ahumanu","Pilikaʻaiea","Peleʻioholani","Lono-a-Piʻilani","Alapaʻi","Lakona","Kalaniʻōpuʻu","Piʻilani"],
 
-		"outerColor": [64,156,39],
-		"innerColor": [255,230,0],
+		"outerColor": [245,152,5],
+		"innerColor": [245,245,152],
 		"favoredReligion": "Tabu",
 		"uniqueName": "Moananuiākea",
 		"uniques": ["Starts with [Sailing]",
@@ -1481,7 +1481,7 @@
 		"tradeRequest": "My friend, are you interested in this arrangement?",
 
         "outerColor": [14, 113, 4],
-        "innerColor": [255, 163, 71],
+        "innerColor": [245,152,5],
 
 		"favoredReligion": "Hinduism",
 		"uniqueName": "Population Growth",
@@ -1543,7 +1543,7 @@
 		"hateHello": "Oh, it's you.",
 		"tradeRequest": "Does this trade work for you, my friend?",
 
-        "outerColor": [88,60,183],
+        "outerColor": [172,72,245],
         "innerColor": [255,255,255],
 
         "favoredReligion": "Wakan Tanka",
@@ -1586,8 +1586,8 @@
 		"afterPeace": "Praise the Lord as he gives peace!",
 		"tradeRequest": "I present you this trade offer.",
 
-		"outerColor": [	255, 255, 204],
-		"innerColor": [	51, 153, 255],
+		"outerColor": [245,245,152],
+		"innerColor": [5,152,245],
 		"favoredReligion": "Judaism",
 		"uniqueName": "Promised Land",
 		"uniques": ["[+1 Food, +1 Faith] from every [Pasture]","[+1 Faith] per [4] population [in all cities]","May choose [1] additional [Founder] beliefs when [founding] a religion"]
@@ -1617,7 +1617,7 @@
 		"tradeRequest": "Better hurry, I may change my mind.",
 		
 		"outerColor": [3,152,3],
-		"innerColor": [244, 249, 255],
+		"innerColor": [152,3,3],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Renaissance",
 		"uniques": ["Empire enters golden age <upon entering the [Renaissance era]>","[+2 Culture] from every [Scientist] <during a Golden Age>","[+2 Science] from every [Artist] <during a Golden Age>"],
@@ -1645,7 +1645,7 @@
 		"hateHello": "Oh, it's you...",
 		"tradeRequest": "I would be grateful if you agreed on the following proposal.",
 		"outerColor": [255, 255, 255],
-		"innerColor": [184, 0, 0],
+		"innerColor": [152,5,76],
 		"favoredReligion": "Shinto",
 		"uniqueName": "Bushido",
 		"uniques": ["No damage penalty for wounded units <for [non-[Air]] units>","[+1 Culture] from every [Fishing Boats]","[+2 Culture] from every [Atoll]"],
@@ -1673,8 +1673,8 @@
         "hateHello": "What do you want?",
         "tradeRequest": "I urge to accept this deal. I have plenty of colored cloth...",
 		
-        "outerColor": [119,59,129],
-        "innerColor": [194,222,155],
+        "outerColor": [152,3,152],
+        "innerColor": [245,245,152],
 		"favoredReligion": "Islam",
 		"uniqueName": "Merchant Economy",
         "uniques": ["[+10]% growth [in all cities]",
@@ -1702,7 +1702,7 @@
 		"hateHello": "That is unfortunate.",
 		"tradeRequest": "My trade delegation should be arriving soon!",
 		
-		"outerColor": [249,190,0],
+		"outerColor": [245,190,0],
 		"innerColor": [205,0,1],
 		"uniqueName": "Nkisi",
 		"uniques": [
@@ -1797,8 +1797,8 @@
 		"hateHello": "Serpent! Tempter! Wretch!",
 		"tradeRequest": "Please accept these simple gifts of one hundred porters carrying sacks of gold dust.",
 		
-		"outerColor": [121,0,2],
-		"innerColor": [234,225,158],
+		"outerColor": [152,3,3],
+		"innerColor": [245,245,152],
 		"favoredReligion": "Islam",
 		"uniqueName": "Songs of the Jeli",
 		"uniqueText": "Cities get +1 Food, +1 Faith for every adjacent desert, -1 Production and +4 Gold from every Mine, -30% Production when constructing Buildings and Military Units in all cities, -20% Gold and Faith cost of purchasing items after discovering currency",
@@ -1870,7 +1870,7 @@
 
 		"spyNames": ["Darshan","Asha","Kuruvilla","Dakshina","Narayan","Lajila","Pulkit","Savatari","Surya","Vineeta"],
 
-		"outerColor": [50,200,200],
+		"outerColor": [3,172,172],
 		"innerColor": [3,3,152],
 		"favoredReligion": "Hinduism",
 		"uniqueName": "Dhamma Lipi",
@@ -1974,8 +1974,8 @@
 		
 		"tradeRequest": "It appears that you do have a reason for existing – to make this deal with me.",
 		"favoredReligion": "Wakan Tanka",
-		"outerColor": [255, 225, 196],
-		"innerColor": [173, 94, 17],
+		"outerColor": [128,128,128],
+		"innerColor": [245,245,152],
 		
 		"uniqueName": "Dine Bizaad",
 		"uniques": ["[+1 Faith] [in all cities]","May buy [Food] buildings with [Faith] [in all cities]","[Faith] cost of purchasing [Food] buildings [-35]%","[-75]% enemy spy effectiveness [in all cities]"],
@@ -1998,7 +1998,7 @@
 		"hateHello": "With you, I always expect the worst.",
 		"tradeRequest": "Our delegation brings goodwill!",
 		
-		"outerColor": [251,236,127],
+		"outerColor": [245,245,128],
 		"innerColor": [152,76,3],
 		"favoredReligion": "Islam",
 		"uniqueName": "Ta-Seti",
@@ -2036,8 +2036,8 @@
 		"neutralHello": "I salute you.",
 		"hateHello": "What are you looking for here?",
 		"tradeRequest": "How do you like my offer?",
-		"outerColor": [241,3,0],
-		"innerColor": [80,11,14],
+		"outerColor": [245,152,152],
+		"innerColor": [152,3,3],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Solidarity",
 		"uniques": ["[-10]% Culture cost of adopting new Policies"],
@@ -2132,7 +2132,7 @@
 		
 		"tradeRequest": "It appears that you do have a reason for existing – to make this deal with me.",
 				
-		"outerColor": [189, 208, 242],
+		"outerColor": [5,152,245],
 		"innerColor": [33,65,65],
 		"uniqueName": "Frozen Frontier",
 		"uniques": ["[+15]% Strength <when fighting in [Tundra] tiles>","[+15]% Strength <when fighting in [Forest] tiles>","[+2 Gold, +2 Food] in cities on [Tundra] tiles","[+2 Faith] in cities on [Tundra] tiles <during a Golden Age>"],
@@ -2159,7 +2159,7 @@
 		"hateHello": "What do you want?",
 		"tradeRequest": "Better hurry, I may change my mind.",
 		
-		"outerColor": [225, 163, 50],
+		"outerColor": [245,152,5],
 		"innerColor": [0, 120, 71],
 		"favoredReligion": "Christianity",
 		"uniqueName": "Mineral Exports",
@@ -2187,7 +2187,7 @@
 		"tradeRequest": "The delegation of Gilgamesh brings you Sumerian gifts. Will you accept them into your city?",
 		
 		"outerColor": [1,42,107],
-		"innerColor": [254,129,19],
+		"innerColor": [245,152,5],
 		"favoredReligion": "Islam",
 		"uniqueName": "Epic Quest",
 		"uniques": ["Receive [+200]% Gold from Barbarian encampments and pillaging Cities",
@@ -2360,7 +2360,7 @@
 		
 		"tradeRequest": "It appears that you do have a reason for existing – to make this deal with me.",
 				
-		"outerColor": [43, 43, 43],
+		"outerColor": [64,64,64],
 		"innerColor": [233, 237, 245],
 		"favoredReligion": "Wakan Tanka",
 		"uniqueName": "Inuit Nunangat",
@@ -2384,8 +2384,8 @@
 		"hateHello": "You defy Heaven with your harsh words!",
 		"tradeRequest": "Our delegation brings gits!",
 		
-		"outerColor": [116,0,155],
-		"innerColor": [254,129,19],
+		"outerColor": [152,3,152],
+		"innerColor": [245,152,5],
 		"uniqueName": "Grand Barays", //Add CHOLOPHAL building for khmer
 		"uniques": ["[+1 Happiness] from every [Aqueduct]",
 			"[+1 Faith] per [1] population [in all cities] <in cities with a [Aqueduct]>",
@@ -2413,8 +2413,8 @@
 		"hateHello": "Yeah nah.",
 		"tradeRequest": "Here are gifts of pounamu, korowai cloaks and huhu grubs.",
 		
-		"outerColor": [205,0,1],
-		"innerColor": [125,235,228],
+		"outerColor": [245,5,5],
+		"innerColor": [5,245,245],
 		"favoredReligion": "Tabu",
 		"uniqueName": "Mana",
 		"uniques": ["Starts with [Sailing]",
@@ -2464,8 +2464,8 @@
 		"hateHello": "You offend me.",
 		"tradeRequest": "Mapuche send gifts. Please accept these.",
 		
-		"outerColor": [0,79,205],
-		"innerColor": [117,163,243],
+		"outerColor": [5,5,245],
+		"innerColor": [88,138,191],
 		"favoredReligion": "Inti",
 		"uniqueName": "Toqui",
 		"uniques": ["[50]% XP gained from combat <for [Military] units>",
@@ -2481,29 +2481,12 @@
 			"Lafken Mapu",
 			"Ina Pire Mapu",
 			"Mamull Mapu",
-			"Rangkul Mapu",
-			"Chadi Mapu",
-			"Pehuen Mapu",
-			"Puel Willi Mapu",
-			"Bafkeh Mapu",
-			"Peni Mapu",
-			"Boroa Mapu",
-			"Lelfun Mapu",
-			"Kallfu Mapu",
-			"Chol Chol Mapu",
-			"Makewe Mapu",
-			"Forowe Mapu",
-			"Warria Mapu",
-			"Tehuel Mapu",
-			"Kunko Mapu",
-			"Molu Mapu",
-			"Rani Mapu",
-			"Xuf Xuf Mapu",
-			"Fudi Mapu"
-		],
+			"Rangkul Map88,138,191"KwaHlomendlini","Hlobane","eThekwini","Mlambongwenya","Eziqwaqweni","eMangweni","Isiphezi","Masotsheni","Mtunzini","Nyakamubi","Dumazulu",
+			"Hlatikulu","Mthonjaneni","Empangeni","Pongola","Tugela","Kwamashu","Ingwavuma","Hluhluwe","Matubatuba","Mhlahlandlela",
+			"Mthatha","Maseru","Lobamba","Qunu"],
 
 		"civilopediaText": [
-			{"text": "From 'Civ 6 Mod'"}
+			{"text": "From 'BNW'"}
 		]
 	},
 	{
@@ -2524,7 +2507,7 @@
 		"tradeRequest": "Friend, I believe I may have found a way to save us all! Look, look and accept my offering!",
 
 		"neutralHello": "A fine day, it helps you.",
-		"outerColor": [198, 141, 99],
+		"outerColor": [200,175,75],
 		"innerColor": [33,65,65],
 		"favoredReligion": "Teotl",
 		"uniqueName": "The Long Count",
@@ -2560,8 +2543,8 @@
 
 		"spyNames": ["Abit","Biisan","Chahta","Chashwi","Watonathi","Waahih","Chito","Chaliis","Chaan","Achaakatabi"],
 
-		"outerColor": [100,40,40],
-		"innerColor": [120,100,230],
+		"outerColor": [152,3,3],
+		"innerColor": [172,72,245],
 		"favoredReligion": "Wakan Tanka",
 		"uniqueName": "Goose Societies",
 		"uniques": ["[+1 Food] from [resource] tiles [in all cities]"],
@@ -2592,7 +2575,7 @@
 
 		"spyNames": ["Edward","Mary","William","Charlotte","Charles","Jacquotte","John","Martha","Benjamin","Christina"],
 
-		"outerColor": [72,2,101],
+		"outerColor": [76,3,152],
 		"innerColor": [255,255,255],
 		"uniqueName": "Flying Gang",
 		"uniques": ["Starts with [Sailing]",
@@ -2630,8 +2613,8 @@
 
 		"spyNames": ["Kinwisiimo","Napiwesi","Napiyehaska","Natopesi","Piyecikapowi","Kitakimiyesi","Kokwetekwisiimo","Hakowesi","Haalakotaaka","Hacipiwasi"],
 		
-		"outerColor": [160,115,185],
-		"innerColor": [230,230,0],
+		"outerColor": [152,5,76],
+		"innerColor": [88,138,191],
 		"favoredReligion": "Wakan Tanka",
 		"uniqueName": "Nepekifaki",
 		"uniques": ["[+2 Food] from every [River] <in cities with a [Water Mill]>",
@@ -2656,8 +2639,8 @@
 		"neutralHello": "Our time has arrived!",
 		"hateHello": "?",
 		"tradeRequest": "Would you listen to my proposal?",
-		"outerColor": [65,54,42],
-		"innerColor": [78,244,234],
+		"outerColor": [65,47,30],
+		"innerColor": [5,245,245],
 		"favoredReligion": "Wakan Tanka",
 		"uniqueName": "Great Expanse",
 		"uniques": ["[+15]% Strength <for [All] units> <when fighting in [Friendly Land] tiles>","[-25]% Culture cost of natural border growth [in all cities]"],
@@ -2687,8 +2670,8 @@
         "hateHello": "State your business.",
         "tradeRequest": "Each man is a good man in the eyes of the Great Spirit. Let us put our minds together at least this once.",
 		
-        "outerColor": [74,59,47],
-        "innerColor": [255,120,0],
+        "outerColor": [65,47,30],
+        "innerColor": [245,152,5],
 		"favoredReligion": "Wakan Tanka",
         "uniqueName": "Dwellers of the Plains",
         "uniques": ["[+15]% Strength <for [Military] units> <in [Plains] tiles>"],
@@ -2750,8 +2733,8 @@
 		"neutralHello": "Hail your Majesty!",
 		"hateHello": "You say? What are you doing here?",
 		"tradeRequest": "Approve the closure sell.",
-		"outerColor": [255,247,241],
-		"innerColor": [116,55,25],
+		"outerColor": [255,255,255],
+		"innerColor": [152,76,3],
 		"uniqueName": "Iklwa",
 		"uniques": ["[-50]% maintenance costs <for [Sword] units>","[-50]% maintenance costs <for [Gunpowder] units>","[+50]% XP gained from combat <for [Military] units>"],
 		"cities": ["Ulundi","Umgungundlovu","Bulawayo","KwaDukuza","Nongoma","oNdini","Nodwengu","Ndonakusuka","Babanango","Khangela",
@@ -2782,8 +2765,8 @@
         "hateHello": "Your arrogance is vast—like my empire once was. Time to reduce both.",
         "tradeRequest": "Trade is the breath between wars. Speak your terms swiftly, before I change my mind.",
 		
-        "outerColor": [57,57,57],
-        "innerColor": [255,45,45],
+        "outerColor": [64,64,64],
+        "innerColor": [245,5,5],
 		"favoredReligion": "Islam",
         "uniqueName": "Ulugh Beg's Observatory",
         "uniques": ["Gain a free [Ulugh Beg's Observatory] [in capital]"],
@@ -2819,8 +2802,8 @@
 
 		"spyNames": ["Takalaua","Kaloafutonga","Havea","Fatafehi","Kaloa","Mataukipa","Ma'uhau","Vaelaveamata","Momo","Fefafa"],
 
-		"outerColor": [164,3,6],
-		"innerColor": [255,240,230],
+		"outerColor": [152,5,76],
+		"innerColor": [152,245,245],
 		"uniqueName": "Lords of the South",
 		"uniques": ["Starts with [Sailing]",
 			        "Comment [Gain 30 [Culture] upon discovering a [City center], increasing by 20 [Culture] each age (modified by game speed)]",
@@ -2889,8 +2872,8 @@
 		"afterPeace": "I am glad the war is finally over.",
 		"tradeRequest": "What do you think?",
 
-		"outerColor": [239, 2, 2],
-		"innerColor": [255, 247, 9],
+		"outerColor": [245,245,5],
+		"innerColor": [245,5,5],
 		"favoredReligion": "Buddhism",
 		"uniqueName": "The Dragon Path",
 		"uniques": ["[+25]% Strength <for [Wounded] units>","[+1 Happiness] from every [Barracks]","[+1 Food] from every [Plantation]"],
@@ -2944,8 +2927,8 @@
         "hateHello": "You meddle in what you do not understand. You mistake diplomacy for weakness.",
         "tradeRequest": "Let us set aside divisions. Trade binds what war would tear apart, do we have an accord?",
 		
-        "outerColor": [26,49,119],
-        "innerColor": [220,88,83],
+        "outerColor": [38,52,128],
+        "innerColor": [245,152,152],
 		"favoredReligion": "Christianity",
         "uniqueName": "Non-Aligned Doctrine",
         "uniques": ["Free Social Policy <upon entering the [Industrial era]>",
