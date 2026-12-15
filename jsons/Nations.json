@@ -2441,12 +2441,8 @@
 			"Whanganui-a-Tara",
 			"Waimapihi pa",
 			"Kororipo pa",
-			"Motakiora"
-		],
-
-		"civilopediaText": [
-			{"text": "From 'Civ 6 Mod'"}
-		]
+			"Motakiora"],
+		"civilopediaText": [{"text": "From 'Civ 6 Mod'"}]
 	},
 	{
 		"name": "The Mapuche",
@@ -2481,13 +2477,7 @@
 			"Lafken Mapu",
 			"Ina Pire Mapu",
 			"Mamull Mapu",
-			"Rangkul Map88,138,191"KwaHlomendlini","Hlobane","eThekwini","Mlambongwenya","Eziqwaqweni","eMangweni","Isiphezi","Masotsheni","Mtunzini","Nyakamubi","Dumazulu",
-			"Hlatikulu","Mthonjaneni","Empangeni","Pongola","Tugela","Kwamashu","Ingwavuma","Hluhluwe","Matubatuba","Mhlahlandlela",
-			"Mthatha","Maseru","Lobamba","Qunu"],
-
-		"civilopediaText": [
-			{"text": "From 'BNW'"}
-		]
+			"Rangkul Mapu"]
 	},
 	{
 		"name": "The Maya",
