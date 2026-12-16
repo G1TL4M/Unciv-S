@@ -1048,7 +1048,7 @@
 		"tradeRequest": "Accept this agreement or suffer the consequences.",
 
         "outerColor": [152,3,3],
-        "innerColor": [3,172,172],
+        "innerColor": [5,245,245],
 
 		"favoredReligion": "Teotl",
 		"uniqueName": "Sacrificial Captives",
@@ -2532,7 +2532,7 @@
 
 		"spyNames": ["Abit","Biisan","Chahta","Chashwi","Watonathi","Waahih","Chito","Chaliis","Chaan","Achaakatabi"],
 
-		"outerColor": [152,3,3],
+		"outerColor": [90,45,3],
 		"innerColor": [172,72,245],
 		"favoredReligion": "Wakan Tanka",
 		"uniqueName": "Goose Societies",
