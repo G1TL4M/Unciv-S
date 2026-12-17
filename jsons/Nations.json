@@ -902,7 +902,7 @@
 		"leaderName": "Tiger Tjalkalyirri",
 		"adjective": ["Anangu"],
 		"startBias": ["Desert"],
-		"preferredVictoryType": "Domination",
+		"preferredVictoryType": "Cultural",
 
 		"startIntroPart1": "",
 		"startIntroPart2": "",
@@ -929,7 +929,7 @@
 		"leaderName": "Roald Amundsen",
 		"adjective": ["Antarctican"],
 		"startBias": ["Snow","Tundra","Avoid Desert"],
-		"preferredVictoryType": "Diplomatic",
+		"preferredVictoryType": "Scientific",
 		"startIntroPart1": " ",
 		"startIntroPart2": " ",
 		"declaringWar": "Prepare for combat!",
@@ -2189,8 +2189,8 @@
 		"outerColor": [38,52,128],
 		"innerColor": [245,152,5],
 		"favoredReligion": "Islam",
-		"uniqueName": "Epic Quest",
-		"uniques": ["Receive [+200]% Gold from Barbarian encampments and pillaging Cities",
+		"uniqueName": "First Civilization",
+		"uniques": ["[2] Free Technologies",
 			"[-50]% City-State Influence degradation"],
 		"cities": ["Uruk",
 			"Eridu","Kish","Ur","Lagash","Nippur",
@@ -2343,7 +2343,7 @@
 	{
 		"name": "The Inuit",
 		"leaderName": "Nakasuk",
-		"adjective": ["The Inuit"],
+		"adjective": ["Inuit"],
 		"startBias": ["Snow"],
 		"preferredVictoryType": "Scientific",
 		
@@ -2569,6 +2569,7 @@
 		"uniqueName": "Flying Gang",
 		"uniques": ["Starts with [Sailing]",
 			        "Comment [May capture killed Embarked and Water units with 50% chance]",
+			        "Receive [+200]% Gold from Barbarian encampments and pillaging Cities",
 					"Earn [250]% of the damage done to [Water] units as [Gold]",
 					"Cannot build [Settler] units <in [non-[Capital]] cities>"],
 		"cities": ["Nassau",
@@ -3683,7 +3684,8 @@
 		"defeated": "Perhaps, in another world, we could have been friends...",
 		"outerColor": [0, 0, 0],
 		"innerColor": [255, 255, 200],
-		"cities": ["Samarkand"]
+		"cities": ["Samarkand"],
+		"uniques": ["Will not be displayed in Civilopedia","Will not be chosen for new games", "Excluded from map editor"]
 	},
 	{
 		"name": "Turpan",
@@ -4167,7 +4169,7 @@
 		"name": "Barbarians",
 		"outerColor": [0,0,0],
         "innerColor": [185,12,12],
-		"uniques": ["Can only heal by pillaging", "Excluded from map editor",
+		"uniques": ["Can only heal by pillaging",
 			"[Water] units gain the [Unable to pillage tiles] promotion"]
 	}
 
