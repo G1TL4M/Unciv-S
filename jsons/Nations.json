@@ -2365,7 +2365,10 @@
 		"uniqueName": "Inuit Nunangat",
 		"uniques": ["[+1 Food] from every [Snow]", "[+1 Food] from every [Tundra]", "[+1 Science] from every [Atoll]"],
 		"cities": ["Iqaluit",
-			"Nunanik","Nuuk","Inuvik","Barrow","Kangerlussuaq","Anchorage","Iglulik","Juneau","Kagyrgyn","Sismiut","Tuktoyaktuk","Kodiak","Pagytkenay","Nome"]
+			"Nunanik","Nuuk","Inuvik","Barrow","Kangerlussuaq",
+			"Anchorage","Yellowknife","Iglulik","Juneau","Kagyrgyn",
+			"Sismiut","Sitka","Tuktoyaktuk","Kodiak","Pagytkenay",
+			"Nome","Alert"]
 	},
 	{
 		"name": "The Khmer",
