@@ -2066,6 +2066,7 @@
 			"[+10]% [Production] [in puppeted cities] <hidden from users>",
 			"[+10]% [Production] [in annexed cities] <hidden from users>",
 			"Can only be built <in [in capital] cities>",
+			"Only available <in cities without a [Ashoka (World Renouncer)]>",
 			"Moves to new capital when capital changes",
 			"Unsellable"]
 	},
@@ -2078,6 +2079,7 @@
 			"[+15]% of excess happiness converted to [Food]",
 			"[+1 Happiness] from all [Food] buildings",
 			"Can only be built <in [in capital] cities>",
+			"Only available <in cities without a [Ashoka (World Conquerer)]>",
 			"Moves to new capital when capital changes",
 			"Unsellable"]
 	},
@@ -2215,6 +2217,18 @@
 			"Moves to new capital when capital changes",
 			"Unsellable"]
 	},
+    {
+		"name": "Catherine II",
+		"uniqueTo": "Russia",
+		"cost": 0,
+		"culture": 1,
+		"uniques": ["Get the leader title of [Catherine II]",
+			"[+1 Science] from [Tundra] tiles [in all cities]",
+			"Can only be built <in [in capital] cities>",
+			"Only available <in cities without a [Peter I]>",
+			"Moves to new capital when capital changes",
+			"Unsellable"]
+	},
 	{
 		"name": "Peter I",
 		"uniqueTo": "Russia",
@@ -2223,6 +2237,7 @@
 		"uniques": ["Get the leader title of [Peter I]",
 			"Science gained from research agreements [+50]%",
 			"Can only be built <in [in capital] cities>",
+			"Only available <in cities without a [Catherine II]>",
 			"Moves to new capital when capital changes",
 			"Unsellable"]
 	},
