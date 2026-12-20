@@ -1748,6 +1748,40 @@
 		]
 	},
 	{
+		"name": "Madagascar",
+        "leaderName": "Ralambo",
+        "adjective": ["Madagascar"],
+        "startBias": ["Avoid [Coast]"],
+        "startIntroPart1": "Hail Ralambo, great King of Imerina and father of Merina traditions. Your wisdom brought unity to the Highlands and strength to the island kingdom of Madagascar through culture, trade, and divine authority.",
+        "startIntroPart2": "O Ralambo, your people await your guidance once more. Will you unite the island and raise a legacy across the seas? Can you build a civilization that will stand the test of time?",
+        "declaringWar": "You dishonor our ancestors—prepare to face the fury of the zebu horn!",
+        "attacked": "You think us isolated, but we are not unprepared. Madagascar endures.",
+        "defeated": "My spirit returns to the ancestors. Guard our sacred lands well—if you can.",
+        "introduction": "Welcome, mighty leader I am Ralambo, the ruler of the great Island of Madagascar.",
+        "neutralHello": "The mountains greet you. Speak honestly, and you may find our friendship enduring.",
+        "hateHello": "We have seen your games before, and we are not amused. This land bows to no deceiver.",
+        "tradeRequest": "From the highlands to the coasts, we offer rare wonders. Are you wise enough to trade?",
+        "outerColor": [255,246,13],
+        "innerColor": [8,117,46],
+        "uniqueName": "Sacred Hills of Imerina",
+        "uniques": [
+            "[Faith] cost of purchasing items in cities [-25]%",
+            "[+1 Culture, +1 Faith] from every [Holy site]",
+            "Comment [[[+1 Culture, +1 Faith] from every [Holy site]] [from each adjecent [Holy site]]]",
+            "[+1 Culture, +1 Faith] from every [Holy site] <with [1] to [6] neighboring [Holy site] tiles> <hidden from users>",
+            "[+1 Culture, +1 Faith] from every [Holy site] <with [2] to [6] neighboring [Holy site] tiles> <hidden from users>",
+            "[+1 Culture, +1 Faith] from every [Holy site] <with [3] to [6] neighboring [Holy site] tiles> <hidden from users>",
+            "[+1 Culture, +1 Faith] from every [Holy site] <with [4] to [6] neighboring [Holy site] tiles> <hidden from users>",
+            "[+1 Culture, +1 Faith] from every [Holy site] <with [5] to [6] neighboring [Holy site] tiles> <hidden from users>",
+            "[+1 Culture, +1 Faith] from every [Holy site] <with [6] to [6] neighboring [Holy site] tiles> <hidden from users>"
+        ],
+        "cities": ["Antananarivo",
+			"Ambohimanga","Ambohitrabiby","Ambohidratrimo","Analamanga","Antsahadinta","Ambatofinandrahana","Ambohimahamasina","Amparafaravola","Antsirambazaha",
+            "Arivonimamo","Ambohijoky","Antongona","Antsirabe","Antsiranana","Ambovombe","Ambalavao","Ambatondrazaka","Tsinjoarivo","Imerimanjaka",
+            "Imerimandroso","Namehana","Toamasina","Mahajanga","Fianarantsoa","Befandriana Avaratra","Manjakandriana","Soavinandriana","Tsiroanomandidy","Vangaindrano"],
+        "spyNames": ["Adityawarman","Airlangga","Citra","Halayudha","Jayakatwang","Lingga","Mahendradatta","Prapana","Raden","Devi"]
+	},
+	{
 		"name": "Majapahit",
 		"leaderName": "Gajah Mada",
 		"adjective": ["Majapahit"],
@@ -1984,6 +2018,44 @@
 			"Leupp","Ganado","Tohatchi","Reec Nos Pos","Shonto"]
 	},
 	{
+		"name": "Nigeria",
+		"leaderName": "Awolowo",
+		"adjective": ["Nigeria"],
+		"startBias": ["River","Lakes"],
+		"preferredVictoryType": "Domination",
+	
+	
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+	
+				"declaringWar": "We cannot tolerate you anymore",
+		"attacked": "The war has hardened us, but it has not broken us",
+		"defeated": "This cannot happen!",
+		"introduction": "Welcome to our land",
+		"neutralHello": "Hello.",
+		"hateHello": "We do not fear war",
+		"tradeRequest": "Check out this",
+		"outerColor": [138, 242, 159],
+		"innerColor": [4, 14, 48],
+		"uniqueName": "Giant of Africa",
+		"uniques": ["[+20]% [Gold] [in capital]","[+20]% [Food] [in capital]","Enemy [Wounded] units must spend [1] extra movement points when inside your territory","All newly-trained [Melee] units [in all cities] receive the [Cover I] promotion"],
+		"cities": ["Lagos",
+"Ibadan",
+"Abuja",
+"Kano",
+"Kaduna",
+"Zaria",
+"Aba",
+"Warri",
+"Jos",
+"Port Harcourt",
+"Benin City",
+"Ife",
+"Umuahia",
+"Ogbomosho",
+"Calabar"],
+	},
+	{
 		"name": "Nubia",
 		"leaderName": "Amanitore",
 		"startBias": ["Desert"],
@@ -2018,6 +2090,33 @@
 		"civilopediaText": [
 			{"text": "From 'Civ 6 Mod'"}
 		]
+	},
+	{
+		"name": "Oman",
+        "leaderName": "Saif bin Sultan",
+        "adjective": ["Omani"],
+        "startBias": ["Coast"],
+        "preferredVictoryType": "Domination",
+        "startIntroPart1": "Greet Saif bin Sultan, Imam of Oman and master of the seas. Under your rule, Oman expanded across Arabia and East Africa, sailing dhows of commerce and conquest alike.",
+        "startIntroPart2": "Great Imam, will you again command the monsoons and carve a legacy upon the waves? Can you build a civilization that will stand the test of time?",
+        "declaringWar": "You threaten the tides that carry our strength. Now you shall be swept away.",
+        "attacked": "You fire the first shot—but Oman shall write the final verse.",
+        "defeated": "Our sails fall still, but our stories are not yet done.",
+        "introduction": "Welcome. I am Saif bin Sultan, Imam of Oman. My people are proud and my dhows are swift.",
+        "neutralHello": "Speak plainly, traveler. Oman is a land of trade and truth, not tricks.",
+        "hateHello": "You speak peace but prepare knives. We have no use for duplicitous guests.",
+        "tradeRequest": "My dhows bring wealth from three continents. Will you trade, or be left behind?",
+        "outerColor": [155,44,24],
+        "innerColor": [211,204,27],
+        "uniqueName": "Chain of the Earth",
+        "uniques": ["[Water] units gain the [Chain of the Earth] promotion",
+            "Gain a free [Seaport] [in annexed cities]",
+            "Gain a free [Seaport] [in puppeted cities]"],
+        "cities": ["Muscat",
+			"Salalah","Nizwa","Sur","Ibra","Bahla","Rustaq","Barka","Muttrah","Sohar",
+            "Sahan","Samail","Khasab","Raysut","Jabrin","Al Hamra","Seeb","Duqm","Thumrait","Shinas",
+            "Manah","Madha","Qurayyat","Suwayq","Bidiyah","Saiq","Malindi","Merca"],
+        "spyNames": ["Qaboos","Al-Khalil","Azzan","Makhzum","Ya'arab","Salim","Thuwaini","Ahmad","Faisal","Turki"]
 	},
 	{
 		"name": "Poland",
@@ -2543,6 +2642,38 @@
 		"cities": ["Cahokia","Coosa","Chickasaw","Alabama","Apalachee","Choctaw","Creek","Hitchiti","Houma","Kansa",
 			"Missouria","Mobilian","Natchez","Osage","Quapaw","Tunica","Yamasee","Yuchi","Quizquiz","Chucalisa",
 			"Nodana","Wapanocca","Chauga","Coste"]
+	},
+	{
+		"name": "The Philippines",
+        "leaderName": "Jose Rizal",
+        "adjective": ["Filipino"],
+        "startBias": ["Coast"],
+        "startIntroPart1": "",
+        "startIntroPart2": "",
+        "declaringWar": "Your actions leave us no choice but to resort to war. Prepare to face the determination of the Filipino people!",
+        "attacked": "You have dared to attack our land! The Philippines will not fall without a fierce and honorable fight!",
+        "defeated": "Defeat today does not mean the end. We will rise again, stronger than ever!",
+        "introduction": "Welcome. I am Jose Rizal, leader of the Filipino people. Peace between us will be based on mutual respect.",
+        "neutralHello": "Greetings. Our meeting should be fruitful for both sides.",
+        "hateHello": "I see hostility in your eyes. But know this: the Filipino people will never back down.",
+        "tradeRequest": "Let us work together and exchange resources for the prosperity of our nations.",
+        "outerColor": [1, 204, 187],
+        "innerColor": [100, 13, 4],
+        "uniqueName": "The Good Fight",
+        "uniques": [
+            "[+2] Movement <for [Civilian] units> <in [your] tiles>",
+            "[1] population [in this city] <upon founding a city> <when number of [Cities] is between [2] and [3]>"
+        ],
+        "cities": [
+            "Malolos","Cavite El Viejo","San Juan del Monte","Pasig","Pateros","Tagig","Kalookan","San Pedro de Makati",
+            "Mandaluyong","San Francisco de Malabon","Noveleta","Imus","Mariquina","Antipolo","Bacoor","Montalban",
+            "Las Pinas","Naik","Tejeros","Maragondon","Biak-na-bato","Capiz","Jaro","Guagua","San Fernando","Angono",
+            "Calamba","Bocaue","Baler","Bacolor","Kakarong","Bacolod","Cebu","Nueva Caceres","Carcar","Nueva Vergara",
+            "San Isidro","Bamban","Tarlac","Bayombong","Palanan"
+        ],
+        "spyNames": [
+            "Antonio","Crisostomo","Gregoria","Apolinario","Andres","Miguel","Pio","Mariano","Tomas","Marcela"
+		]
 	},
 	{
 		"name": "The Republic of Pirates",
@@ -3128,6 +3259,7 @@
 		"outerColor": [0, 0, 0],
 		"innerColor": [139, 96, 255],
 		"cities": ["Sanxingdui"],
+		"uniques": ["Will not be displayed in Civilopedia", "Will not be chosen for new games", "Excluded from map editor"],
 
 		"civilopediaText": [{"text": "Yoinked from 'YACM'"}]
 	},
@@ -3222,6 +3354,7 @@
 		"outerColor": [0, 0, 0],
 		"innerColor": [56, 255, 112],
 		"cities": ["Manila"],
+		"uniques": ["Will not be displayed in Civilopedia", "Will not be chosen for new games", "Excluded from map editor"],
 
 		"civilopediaText": [{"text": "Capital of The Philippines"}]
 	},
