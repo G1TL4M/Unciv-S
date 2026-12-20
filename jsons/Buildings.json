@@ -2417,6 +2417,7 @@
 		"uniques": ["Get the leader title of [George Washington]",
 			"[+10]% Strength <when fighting units from a Civilization with more Cities than you>",
 			"[2] Free Social Policies",
+			"[1] population [in capital] <upon entering a Golden Age>",
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Abraham Lincoln]>",
 			"Only available <in cities without a [Benjamin Franklin]>",
