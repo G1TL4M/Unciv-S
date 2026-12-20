@@ -2056,6 +2056,32 @@
 			"Unsellable"]
 	},
     {
+		"name": "Ashoka (World Conquerer)",
+		"uniqueTo": "Maurya",
+		"cost": 0,
+		"production": 1,
+		"uniques": ["Get the leader title of [Ashoka (World Conquerer)]",
+			"[+15]% of excess happiness converted to [Production]",
+			"Comment [+10% Production in cities that weren't settled by you]",
+			"[+10]% [Production] [in puppeted cities] <hidden from users>",
+			"[+10]% [Production] [in annexed cities] <hidden from users>",
+			"Can only be built <in [in capital] cities>",
+			"Moves to new capital when capital changes",
+			"Unsellable"]
+	},
+	{
+		"name": "Ashoka (World Renouncer)",
+		"uniqueTo": "Maurya",
+		"cost": 0,
+		"happiness": 1,
+		"uniques": ["Get the leader title of [Ashoka (World Renouncer)]",
+			"[+15]% of excess happiness converted to [Food]",
+			"[+1 Happiness] from all [Food] buildings",
+			"Can only be built <in [in capital] cities>",
+			"Moves to new capital when capital changes",
+			"Unsellable"]
+	},
+    {
 		"name": "Genghis Khan",
 		"uniqueTo": "Mongolia",
 		"cost": 0,
@@ -2068,6 +2094,27 @@
 			"Moves to new capital when capital changes",
 			"Unsellable"]
 	},
+    {
+		"name": "Ibn Battuta",
+		"uniqueTo": "Morocco",
+		"cost": 0,
+		"science": 1,
+		"uniques": ["Get the leader title of [Ibn Battuta]",
+			"[+1] Sight <for [All] units>",
+			"Can only be built <in [in capital] cities>",
+			"Moves to new capital when capital changes",
+			"Unsellable"]
+	},
+    {
+		"name": "Amina",
+		"uniqueTo": "Nigeria",
+		"cost": 0,
+		"gold": 1,
+		"uniques": ["Get the leader title of [Amina]",
+			"Can only be built <in [in capital] cities>",
+			"Moves to new capital when capital changes",
+			"Unsellable"]
+	},
 	{
 		"name": "Cyrus",
 		"uniqueTo": "Persia",
@@ -2075,7 +2122,7 @@
 		"happiness": 1,
 		"uniques": ["Get the leader title of [Cyrus]",
 			"[+1] Movement <for [Military] units> <during a Golden Age>",
-			"Comment [Removes puppet state penalty]",
+			"Comment [Removes puppet city penalty]",
 			"[+25]% [Science] [in puppeted cities] <hidden from users>",
 			"[+25]% [Culture] [in puppeted cities] <hidden from users>",
 			"[+3 Happiness] [in puppeted cities] <hidden from users>",
@@ -2277,8 +2324,9 @@
 		"gold": 1,
 		"uniques": ["Get the leader title of [Poundmaker]",
 			"[+1 Food] from each Trade Route",
-			"[+1 Gold] from every [Camp]",
+			"[+1 Gold] from [Camp] tiles [in all cities]",
 			"[+1 Gold] from [Pasture] tiles [in all cities]",
+			"Can only be built <in [in capital] cities>",
 			"Moves to new capital when capital changes",
 			"Unsellable"]
 	},
@@ -2303,6 +2351,26 @@
 		"happiness": 2,
 		"uniques": ["Get the leader title of [Lautaro]",
 			"[+67]% Strength <during a Golden Age>",
+			"Can only be built <in [in capital] cities>",
+			"Moves to new capital when capital changes",
+			"Unsellable"]
+	},
+	{
+		"name": "Jose Rizal",
+		"uniqueTo": "The Philippines",
+		"cost": 0,
+		"culture": 1,
+		"uniques": ["Get the leader title of [Jose Rizal]",
+			"Can only be built <in [in capital] cities>",
+			"Moves to new capital when capital changes",
+			"Unsellable"]
+	},
+    {
+		"name": "Edward Teach",
+		"uniqueTo": "The Republic of Pirates",
+		"cost": 0,
+		"gold": 1,
+		"uniques": ["Get the leader title of [Edward Teach]",
 			"Can only be built <in [in capital] cities>",
 			"Moves to new capital when capital changes",
 			"Unsellable"]
