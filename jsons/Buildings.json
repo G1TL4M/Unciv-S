@@ -2290,6 +2290,17 @@
 			"Unsellable"]
 	},
     {
+		"name": "Jandamarra",
+		"uniqueTo": "The Bunuba",
+		"cost": 0,
+		"culture": 1,
+		"uniques": ["Get the leader title of [Jandamarra]",
+			"[Military] units gain the [Pigeon] promotion",
+			"Can only be built <in [in capital] cities>",
+			"Moves to new capital when capital changes",
+			"Unsellable"]
+	},
+    {
         "name": "Ambiorix",
 		"uniqueTo": "The Celts",
 		"cost": 0,
