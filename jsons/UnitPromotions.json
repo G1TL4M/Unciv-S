@@ -813,6 +813,11 @@
 		"uniques": ["May attack when embarked","[0] Movement point cost to embark","[2] Movement point cost to disembark"]
 	},
 	{
+		"name": "Pigeon", // Jandamarra
+		"uniques": ["Withdraws before melee combat <with [40]% chance>","Can move after attacking"]
+		// That sounds REALLY annoying
+	},
+	{
 		"name": "Qhapaq Nan", // Pachacuti
 		"uniques": ["Can pass through impassable tiles <after adopting [Civil Service]>"]
 	},
