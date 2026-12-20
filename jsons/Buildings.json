@@ -1688,6 +1688,21 @@
 			"Moves to new capital when capital changes",
 			"Unsellable"]
 	},
+    {
+		"name": "Elizabeth I",
+		"uniqueTo": "England",
+		"cost": 0,
+		"gold": 1,
+		"uniques": ["Get the leader title of [Elizabeth I]",
+			"Gain [30] [Culture] <upon founding a city> <on foreign continents>",
+			"[Gold] cost of purchasing [Settler] units [-15]%",
+			"Can only be built <in [in capital] cities>",
+			"Only available <in cities without a [Eleanor of Aquitaine]>",
+			"Only available <in cities without a [Victoria]>",
+			"Only available <in cities without a [Winston Churchill]>",
+			"Moves to new capital when capital changes",
+			"Unsellable"]
+	},
 	{
 		"name": "Victoria",
 		"uniqueTo": "England",
@@ -1698,6 +1713,7 @@
 			"[+2 Production] from every [Factory]","[+2 Production] from every [Manufactory]",
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Eleanor of Aquitaine]>",
+			"Only available <in cities without a [Elizabeth I]>",
 			"Only available <in cities without a [Winston Churchill]>",
 			"Moves to new capital when capital changes",
 			"Unsellable"]
@@ -1710,6 +1726,7 @@
 			"",
 			"Can only be built <in [in capital] cities>",
 			"Only available <in cities without a [Eleanor of Aquitaine]>",
+			"Only available <in cities without a [Elizabeth I>",
 			"Only available <in cities without a [Victoria]>",
 			"Moves to new capital when capital changes",
 			"Unsellable"]
@@ -2502,11 +2519,12 @@
 		// Either England or France can select this
 		"cost": 0,
 		"culture": 1,
-		"uniques": ["Comment [Unique to England and France",
+		"uniques": ["Comment [Unique to England and France]",
 			"Unbuildable","Get the leader title of [Eleanor Of Aquitaine]",
 			"Influence of all other civilizations with all city-states degrades [30]% faster",
 			"Can spend Gold to annex or puppet a City-State that has been your Ally for [7] turns",
 			"Only available <in cities without a [Charlemagne]>",
+			"Only available <in cities without a [Elizabeth I]>",
 			"Only available <in cities without a [Lafayette]>",
 			"Only available <in cities without a [Napoleon Bonaparte]>",
 			"Only available <in cities without a [Victoria]>",
